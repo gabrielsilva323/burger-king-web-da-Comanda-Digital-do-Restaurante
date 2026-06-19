@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Burger King | Painel do Garçom</title>
+
+   
+    <link rel="stylesheet" href="css/style.css">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-rounded/css/uicons-bold-rounded.css">
+</head>
+
+<body class="pedido-page">
+
+   
+    <header class="pedido-header">
+        <div class="pedido-title">
+            <img src="assets/logos/Logo.png" alt="Burger King">
+            <h1>Painel do Garçom</h1>
+        </div>
+
+        <div class="garcom-actions">
+            <button class="garcom-refresh" id="atualizar">
+                <i class="fi fi-br-refresh"></i>
+                Atualizar
+            </button>
+            <a href="index.html" class="pedido-exit" id="sair">
+                <i class="fi fi-br-exit"></i>
+            </a>
+        </div>
+    </header>
+
+    
+    <main class="garcom-container">
+
+        <div class="garcom-section-title">
+            <h2>Pedidos Recebidos <span id="garcom-count">(0)</span></h2>
+        </div>
+
+        
+        <section class="garcom-grid" id="garcom-grid"></section>
+
+       
+        <div class="garcom-empty" id="garcom-empty">
+            <i class="fi fi-br-receipt"></i>
+            <span>Nenhum pedido recebido ainda.</span>
+            <small>Os pedidos enviados pela tela do cliente aparecem aqui.</small>
+        </div>
+
+    </main>
+
+    
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

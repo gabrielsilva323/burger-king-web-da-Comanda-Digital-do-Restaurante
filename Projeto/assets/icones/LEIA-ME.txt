@@ -1,0 +1,1 @@
+Os icones deste projeto sao carregados via Flaticon (CDN uicons). Pasta reservada para icones locais.

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Burger King | Login do Garçom</title>
+
+   
+    <link rel="stylesheet" href="css/style.css">
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-rounded/css/uicons-bold-rounded.css">
+</head>
+
+<body class="login-page">
+
+    <main class="login-wrapper">
+
+        
+        <section class="login-brand">
+            <img src="assets/logos/Logo.png" alt="Burger King">
+            <h1>BURGER KING</h1>
+            <p>Área do Garçom</p>
+        </section>
+
+       
+        <section class="login-box">
+
+            <div class="login-header">
+                <h2>Acessar Painel</h2>
+                <span>Entre com seu e-mail e senha</span>
+            </div>
+
+           
+            <form class="login-form" id="login-form" novalidate>
+
+               
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <div class="input-container" id="email-container">
+                        <i class="fi fi-br-envelope input-icon"></i>
+                        <input type="email" id="email" placeholder="Digite seu e-mail">
+                    </div>
+                </div>
+
+               
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-container" id="senha-container">
+                        <i class="fi fi-br-lock input-icon"></i>
+                        <input type="password" id="senha" placeholder="Digite sua senha">
+                    </div>
+                </div>
+
+              
+                <p class="form-message" id="login-message"></p>
+
+              
+                <button type="submit" class="login-button-submit">
+                    <i class="fi fi-br-sign-in-alt"></i>
+                    Entrar
+                </button>
+
+               
+                <a href="index.html" class="login-back">
+                    <i class="fi fi-br-arrow-left"></i>
+                    Voltar ao início
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+  
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Burger King | Cardápio</title>
+
+    
+    <link rel="stylesheet" href="css/style.css">
+
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-bold-rounded/css/uicons-bold-rounded.css">
+</head>
+
+<body>
+
+    
+    <header class="header">
+
+        <div class="logo-area">
+            <img src="assets/logos/Logo.png" alt="Burger King">
+            <div class="logo-text">
+                <h1>BURGER KING</h1>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html">
+                <i class="fi fi-br-home menu-icon"></i>
+                <span>Início</span>
+            </a>
+            <a href="cliente.html">
+                <i class="fi fi-br-menu-burger menu-icon"></i>
+                <span>Cardápio</span>
+            </a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="index.html" class="profile-button">
+                <i class="fi fi-br-exit profile-icon"></i>
+                <span>Sair</span>
+            </a>
+        </div>
+
+    </header>
+
+    
+    <section class="category-bar">
+        <button class="active" data-categoria="todos">
+            <i class="fi fi-br-apps category-icon"></i>
+            Todos
+        </button>
+        <button data-categoria="hamburguer">
+            <i class="fi fi-br-hamburger category-icon"></i>
+            Hambúrgueres
+        </button>
+        <button data-categoria="frango">
+            <i class="fi fi-br-drumstick category-icon"></i>
+            Frango
+        </button>
+        <button data-categoria="acompanhamento">
+            <i class="fi fi-br-french-fries category-icon"></i>
+            Acompanhamentos
+        </button>
+        <button data-categoria="bebida">
+            <i class="fi fi-br-glass category-icon"></i>
+            Bebidas
+        </button>
+        <button data-categoria="sobremesa">
+            <i class="fi fi-br-ice-cream category-icon"></i>
+            Sobremesas
+        </button>
+    </section>
+
+   
+    <div class="cliente-layout">
+
+        
+        <main class="products-container">
+
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Whopper Duplo.avif" alt="Whopper">
+                    <span class="price">R$ 28.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Whopper</h2>
+                    <p class="description">Carne grelhada no fogo, alface, tomate, cebola, picles e maionese no pão com gergelim.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Whopper Duplo.avif" alt="Whopper Duplo">
+                    <span class="price">R$ 35.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Whopper Duplo</h2>
+                    <p class="description">Duas carnes grelhadas no fogo, cheddar, salada e molho especial.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Cheese Burger.avif" alt="Cheeseburger">
+                    <span class="price">R$ 22.50</span>
+                </div>
+                <div class="card-content">
+                    <h2>Cheeseburger</h2>
+                    <p class="description">Carne grelhada, queijo derretido, picles, cebola, ketchup e mostarda.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Whopper Duplo.avif" alt="Big King">
+                    <span class="price">R$ 32.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Big King</h2>
+                    <p class="description">Dois hambúrgueres, queijo, alface, cebola, picles e molho especial.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Whopper Duplo.avif" alt="Big King XXL">
+                    <span class="price">R$ 41.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Big King XXL</h2>
+                    <p class="description">Quatro carnes grelhadas, queijo cheddar duplo e molho da casa.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="hamburguer">
+                <div class="image-area">
+                    <img src="assets/imagens/Cheese Burger.avif" alt="Rodeo Burger">
+                    <span class="price">R$ 16.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Rodeo Burger</h2>
+                    <p class="description">Carne grelhada, cebola empanada, queijo e molho barbecue.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+          
+
+            <article class="card" data-categoria="frango">
+                <div class="image-area">
+                    <img src="assets/imagens/Cheese Burger.avif" alt="Chicken Crispy">
+                    <span class="price">R$ 26.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Chicken Crispy</h2>
+                    <p class="description">Filé de frango empanado crocante, alface e maionese no pão macio.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="frango">
+                <div class="image-area">
+                    <img src="assets/imagens/Cheese Burger.avif" alt="Chicken Junior">
+                    <span class="price">R$ 15.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Chicken Junior</h2>
+                    <p class="description">Versão menor do sanduíche de frango crocante com maionese.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="frango">
+                <div class="image-area">
+                    <img src="assets/imagens/Onion Rings.jfif" alt="Nuggets">
+                    <span class="price">R$ 19.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Nuggets (10 un.)</h2>
+                    <p class="description">Dez pedaços de frango empanado, crocantes por fora e macios por dentro.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            
+
+            <article class="card" data-categoria="acompanhamento">
+                <div class="image-area">
+                    <img src="assets/imagens/Batata Frita.jfif" alt="Batata Frita">
+                    <span class="price">R$ 12.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Batata Frita</h2>
+                    <p class="description">Batatas douradas e crocantes, levemente salgadas.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="acompanhamento">
+                <div class="image-area">
+                    <img src="assets/imagens/Onion Rings.jfif" alt="Onion Rings">
+                    <span class="price">R$ 14.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Onion Rings</h2>
+                    <p class="description">Anéis de cebola empanados, crocantes e dourados.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="acompanhamento">
+                <div class="image-area">
+                    <img src="assets/imagens/Batata Frita.jfif" alt="Batata Cheddar e Bacon">
+                    <span class="price">R$ 18.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Batata Cheddar &amp; Bacon</h2>
+                    <p class="description">Batata frita coberta com cheddar cremoso e pedaços de bacon.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="acompanhamento">
+                <div class="image-area">
+                    <img src="assets/imagens/Onion Rings.jfif" alt="Chicken Fries">
+                    <span class="price">R$ 17.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Chicken Fries</h2>
+                    <p class="description">Tirinhas de frango empanado em formato de batata, super crocantes.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            
+
+            <article class="card" data-categoria="bebida">
+                <div class="image-area">
+                    <img src="assets/imagens/Coca Cola.jfif" alt="Coca Cola">
+                    <span class="price">R$ 9.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Coca-Cola</h2>
+                    <p class="description">Refrigerante gelado tradicional, copo de 500 ml.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="bebida">
+                <div class="image-area">
+                    <img src="assets/imagens/Pepsi.avif" alt="Pepsi">
+                    <span class="price">R$ 8.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Pepsi</h2>
+                    <p class="description">Refrigerante Pepsi bem gelado, copo de 500 ml.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="bebida">
+                <div class="image-area">
+                    <img src="assets/imagens/Pepsi.avif" alt="Guaraná">
+                    <span class="price">R$ 8.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Guaraná Antarctica</h2>
+                    <p class="description">Refrigerante de guaraná gelado, copo de 500 ml.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="bebida">
+                <div class="image-area">
+                    <img src="assets/imagens/Coca Cola.jfif" alt="Suco de Laranja">
+                    <span class="price">R$ 10.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Suco de Laranja</h2>
+                    <p class="description">Suco natural de laranja, gelado e refrescante.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="bebida">
+                <div class="image-area">
+                    <img src="assets/imagens/Coca Cola.jfif" alt="Água Mineral">
+                    <span class="price">R$ 5.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Água Mineral</h2>
+                    <p class="description">Garrafa de água mineral sem gás, 500 ml.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            
+
+            <article class="card" data-categoria="sobremesa">
+                <div class="image-area">
+                    <img src="assets/imagens/Sundae Chocolate.avif" alt="Sundae Chocolate">
+                    <span class="price">R$ 10.50</span>
+                </div>
+                <div class="card-content">
+                    <h2>Sundae Chocolate</h2>
+                    <p class="description">Sorvete cremoso coberto com calda de chocolate.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="sobremesa">
+                <div class="image-area">
+                    <img src="assets/imagens/Sundae Chocolate.avif" alt="Sundae Caramelo">
+                    <span class="price">R$ 10.50</span>
+                </div>
+                <div class="card-content">
+                    <h2>Sundae Caramelo</h2>
+                    <p class="description">Sorvete cremoso coberto com calda de caramelo.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="sobremesa">
+                <div class="image-area">
+                    <img src="assets/imagens/Sundae Chocolate.avif" alt="Torta de Maçã">
+                    <span class="price">R$ 7.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Torta de Maçã</h2>
+                    <p class="description">Torta quentinha de maçã com massa folhada crocante.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+            <article class="card" data-categoria="sobremesa">
+                <div class="image-area">
+                    <img src="assets/imagens/Sundae Chocolate.avif" alt="Milkshake Ovomaltine">
+                    <span class="price">R$ 16.90</span>
+                </div>
+                <div class="card-content">
+                    <h2>Milkshake Ovomaltine</h2>
+                    <p class="description">Milkshake cremoso com flocos crocantes de Ovomaltine.</p>
+                    <div class="quantity-area">
+                        <span>Qtd:</span>
+                        <div class="quantity-box">
+                            <button class="qty-minus">−</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                    </div>
+                    <div class="card-spacer"></div>
+                    <button class="add-btn">+ Adicionar</button>
+                </div>
+            </article>
+
+        </main>
+
+        
+        <aside class="comanda">
+
+            <div class="comanda-header">
+                <h2>Minha Comanda</h2>
+                <span class="comanda-count">0 itens</span>
+            </div>
+
+            
+            <div class="comanda-mesa">
+                <label for="mesa">Número da mesa</label>
+                <input type="number" id="mesa" min="1" placeholder="Ex: 5">
+            </div>
+
+            
+            <ul class="comanda-lista" id="comanda-lista">
+                <li class="comanda-vazia">Nenhum item adicionado ainda.</li>
+            </ul>
+
+            
+            <div class="comanda-total">
+                <span>Total</span>
+                <strong id="comanda-total-valor">R$ 0.00</strong>
+            </div>
+
+           
+            <p class="form-message" id="comanda-message"></p>
+
+            
+            <button class="comanda-enviar" id="enviar-pedido">
+                <i class="fi fi-br-paper-plane"></i>
+                Enviar Pedido
+            </button>
+
+        </aside>
+
+    </div>
+
+    
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
